@@ -11,6 +11,8 @@ export const userData = {
     "company": "myhome",
     "about": "Achieved my Bachelor of Science in Computer Science from Florida International University (FIU). Always eager to learn and grow. Currently exploring new projects to push my limits and make an impact. Happy to connect and collaborate!",
     "projects": [{
+        "url": "https://thejourney.vercel.app",
+        "githubURL": "https://github.com/mshah20/journey",
         "title": "Journey",
         "image": journeyPage,
         "description": "Improve your job search by getting ahead of the curve. We provide the tools, you choose the path.",
